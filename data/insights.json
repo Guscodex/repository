@@ -1,0 +1,53 @@
+{
+  "_meta": { "note": "Artigos com status 'rascunho' são textos-base para revisão do autor antes da publicação. Troque para 'publicado' e preencha 'date' ao publicar." },
+  "themes": ["Inovação", "Inteligência artificial", "Educação", "Indústria", "Transformação digital", "Inovação aberta", "Políticas públicas", "Desenvolvimento territorial", "Desenvolvimento de negócios", "Captação de recursos", "Gestão de projetos", "Ecossistemas", "Startups", "Tecnologia"],
+  "items": [
+    {
+      "id": "do-desafio-ao-projeto-financiavel",
+      "title": "Do desafio ao projeto financiável",
+      "category": "Framework",
+      "themes": ["Captação de recursos", "Gestão de projetos"],
+      "status": "rascunho",
+      "date": null,
+      "readMin": 4,
+      "excerpt": "Por que tantas propostas de fomento começam pelo edital e terminam sem aderência, e como inverter a ordem.",
+      "body": [
+        { "h": "O erro comum", "p": "Muitas organizações abrem o edital, gostam do valor e tentam encaixar um projeto. O resultado costuma ser uma proposta que responde ao formulário, mas não demonstra o desafio tecnológico, o risco ou o impacto que o financiador procura." },
+        { "h": "Inverter a ordem", "p": "O caminho mais sólido começa pelo problema: evidências, stakeholders e resultado esperado. Depois vem o desenho do projeto, com escopo, plano de trabalho, orçamento e riscos. Só então se busca o instrumento, checando regra a regra se o projeto é elegível." },
+        { "h": "Aderência é uma análise, não uma opinião", "p": "Cada chamada define público, porte, temas, contrapartidas e documentos. Um checklist de elegibilidade feito antes da redação economiza semanas de trabalho em propostas que não passariam da triagem." },
+        { "h": "Na prática", "p": "O framework de estruturação deste site organiza esse caminho em seis fases, do Discovery à avaliação de impacto, e o Funding Hub mostra como acompanhar oportunidades em um pipeline." }
+      ]
+    },
+    {
+      "id": "cpsi-comprar-o-problema",
+      "title": "CPSI: contratar pelo problema, não pela solução",
+      "category": "Análise",
+      "themes": ["Políticas públicas", "Inovação aberta", "Startups"],
+      "status": "rascunho",
+      "date": null,
+      "readMin": 5,
+      "excerpt": "O Marco Legal das Startups permite que o poder público descreva o problema e os resultados esperados e deixe o mercado propor caminhos.",
+      "body": [
+        { "h": "Uma mudança de lógica", "p": "Na contratação tradicional, o órgão especifica o que quer comprar. A Lei Complementar nº 182/2021 abriu outro caminho: o edital pode se limitar a indicar o problema e os resultados esperados, e as soluções são avaliadas por critérios como potencial de resolver o problema e viabilidade." },
+        { "h": "Teste antes de escala", "p": "O Contrato Público para Solução Inovadora tem vigência limitada a 12 meses, prorrogável por mais 12. É um contrato de teste. Se a solução funcionar, a lei permite um contrato de fornecimento posterior, nas condições que ela define." },
+        { "h": "Onde as iniciativas tropeçam", "p": "Desafios mal descritos, sem linha de base nem indicador, e pouca inteligência de mercado antes do edital. A etapa de Problem Discovery e a de Market Intelligence costumam definir o sucesso do processo." },
+        { "h": "Cuidados", "p": "Este texto é informativo e não substitui a análise jurídica do órgão, que deve verificar a legislação aplicável e normas locais." }
+      ]
+    },
+    {
+      "id": "ia-comeca-pelo-processo",
+      "title": "IA nas organizações começa pelo processo",
+      "category": "Opinião",
+      "themes": ["Inteligência artificial", "Transformação digital"],
+      "status": "rascunho",
+      "date": null,
+      "readMin": 3,
+      "excerpt": "Antes de escolher a ferramenta, mapeie o processo, os dados disponíveis e o indicador que vai provar valor.",
+      "body": [
+        { "h": "Ferramenta não é estratégia", "p": "A pressão por usar IA leva muitas equipes a começar pela ferramenta. Sem um processo mapeado e uma linha de base, fica impossível saber se o piloto gerou valor." },
+        { "h": "Três perguntas", "p": "Qual processo tem dor clara e volume relevante? Que dados existem e quem responde por eles? Qual indicador vai mostrar que funcionou? Com essas respostas, a escolha da tecnologia fica mais simples." },
+        { "h": "Pessoas e regras", "p": "Capacitação e diretrizes de uso responsável fazem parte do projeto desde o início, não depois do piloto." }
+      ]
+    }
+  ]
+}

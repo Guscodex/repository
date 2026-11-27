@@ -1,0 +1,90 @@
+{
+  "_meta": { "note": "Ofertas de consultoria. Não há promessa de resultado financeiro, aprovação de funding ou sucesso de projeto." },
+  "disclaimer": "Os serviços apoiam análise, estruturação e execução. Aprovação em editais, captação e resultados dependem de regras dos financiadores, da avaliação de terceiros e de fatores fora do controle da consultoria.",
+  "items": [
+    {
+      "id": "innovation-strategy", "n": "S1", "title": "Innovation Strategy", "pillar": "var(--p1)",
+      "short": "Diagnóstico, estratégia, roadmap, priorização e governança.",
+      "problem": "A organização investe em iniciativas de inovação dispersas, sem prioridades claras nem forma de medir resultado.",
+      "audience": ["Indústrias e empresas de médio porte", "Instituições de educação e tecnologia", "Áreas de inovação recém-criadas"],
+      "objective": "Dar foco, critério de decisão e sequência às iniciativas de inovação.",
+      "approach": "Diagnóstico de maturidade em 11 dimensões, oficinas com a liderança e construção conjunta do roadmap.",
+      "steps": ["Diagnóstico", "Análise de cenário", "Oportunidades", "Priorização", "Roadmap", "Governança"],
+      "deliverables": ["Mapa de maturidade", "Matriz de priorização", "Roadmap estratégico", "Modelo de governança", "Indicadores"],
+      "benefits": ["Prioridades explícitas e compartilhadas", "Rito de decisão com critérios", "Base para captar recursos com coerência"],
+      "link": "consulting.html#diagnostic"
+    },
+    {
+      "id": "project-structuring", "n": "S2", "title": "Innovation Project Structuring", "pillar": "var(--p2)",
+      "short": "Objetivos, escopo, cronograma, orçamento, indicadores e riscos.",
+      "problem": "Há uma boa ideia ou um desafio relevante, mas falta um projeto que se sustente diante de diretoria, parceiro ou financiador.",
+      "audience": ["Empresas com desafios tecnológicos", "ICTs e instituições de ensino", "Órgãos públicos"],
+      "objective": "Transformar ideia ou desafio em projeto estruturado, viável e executável.",
+      "approach": "Framework de 6 fases, do Discovery à avaliação de impacto, com artefatos padronizados.",
+      "steps": ["Discovery", "Strategic Alignment", "Project Design", "Funding Strategy", "Implementation", "Impact & Evaluation"],
+      "deliverables": ["Problem statement", "Termo de abertura", "EAP/WBS", "Cronograma", "Orçamento", "Matriz de riscos", "Indicadores"],
+      "benefits": ["Projeto defensável e comparável", "Riscos conhecidos antes da execução", "Pronto para buscar recursos"],
+      "link": "project-structuring.html"
+    },
+    {
+      "id": "funding-strategy", "n": "S3", "title": "Funding Strategy", "pillar": "var(--p3)",
+      "short": "Mapeamento de oportunidades, aderência, propostas e pipeline.",
+      "problem": "A organização não sabe quais instrumentos de fomento e incentivo combinam com seus projetos ou perde prazos de editais.",
+      "audience": ["Empresas inovadoras", "Startups", "ICTs", "Instituições do Sistema S"],
+      "objective": "Identificar instrumentos aderentes e organizar a captação como um pipeline gerenciável.",
+      "approach": "Mapeamento de instrumentos (não reembolsável, crédito, incentivo fiscal, cooperação), análise de elegibilidade regra a regra e apoio à proposta.",
+      "steps": ["Mapeamento", "Elegibilidade", "Aderência", "Estruturação da proposta", "Submissão", "Acompanhamento"],
+      "deliverables": ["Mapa de instrumentos", "Matriz de aderência", "Pipeline de funding", "Apoio à redação da proposta"],
+      "benefits": ["Menos esforço em editais sem aderência", "Calendário de oportunidades", "Propostas mais consistentes"],
+      "link": "funding.html"
+    },
+    {
+      "id": "open-innovation", "n": "S4", "title": "Open Innovation", "pillar": "var(--p1)",
+      "short": "Desafios, scouting, conexão com startups, PoCs e parcerias.",
+      "problem": "A empresa quer se conectar a startups e ICTs, mas não tem processo para escolher desafios, avaliar soluções e testar com segurança.",
+      "audience": ["Indústrias", "Empresas de serviços", "Programas e hubs de inovação"],
+      "objective": "Estruturar um ciclo de inovação aberta, do desafio à escala.",
+      "approach": "Fluxo Challenge → Scouting → Selection → Matchmaking → PoC → Validation → Scale, com experiência prática em maratonas, hackathons e programas de inovação.",
+      "steps": ["Challenge", "Scouting", "Selection", "Matchmaking", "PoC", "Validation", "Scale"],
+      "deliverables": ["Declaração de desafios", "Mapa de soluções", "Critérios de seleção", "Plano de PoC", "Relatório de validação"],
+      "benefits": ["Acesso a soluções externas com método", "PoCs com escopo e métricas", "Rede de parceiros"],
+      "link": "consulting.html#open-innovation"
+    },
+    {
+      "id": "public-innovation", "n": "S5", "title": "Public Innovation & CPSI", "pillar": "var(--p3)",
+      "short": "Desafios públicos, desenho de desafios, inteligência de mercado e estruturação.",
+      "problem": "O órgão tem um problema que o mercado pode resolver de formas novas, mas não sabe como desenhar o desafio nem qual instrumento usar.",
+      "audience": ["Prefeituras", "Secretarias estaduais", "Autarquias e empresas públicas"],
+      "objective": "Apoiar a estruturação técnica de iniciativas de inovação pública e de contratação de soluções inovadoras.",
+      "approach": "Framework em 7 etapas, alinhado à LC 182/2021 e à Lei 14.133/2021, sempre com validação jurídica do órgão.",
+      "steps": ["Problem Discovery", "Challenge Design", "Market Intelligence", "Procurement Structuring", "Selection", "Experimentation", "Evaluation & Scaling"],
+      "deliverables": ["Ficha do problema", "Declaração do desafio", "Mapa de soluções", "Matriz de critérios", "Plano de teste"],
+      "benefits": ["Desafio descrito pelo problema, não pela solução", "Inteligência de mercado antes do edital", "Governança da experimentação"],
+      "link": "cpsi.html"
+    },
+    {
+      "id": "digital-ai", "n": "S6", "title": "Digital Transformation & AI", "pillar": "var(--p4)",
+      "short": "Diagnóstico digital, automação, IA, prototipagem e governança.",
+      "problem": "Há pressão para usar IA e automação, mas sem clareza sobre onde há valor, quais dados existem e como governar o uso.",
+      "audience": ["Empresas e instituições em digitalização", "Áreas de operação e atendimento", "Equipes de educação corporativa"],
+      "objective": "Priorizar casos de uso viáveis e de valor, prototipar e preparar pessoas e regras.",
+      "approach": "Problema antes da ferramenta: mapeamento de processos, avaliação de dados e viabilidade, protótipos rápidos e gestão da mudança.",
+      "steps": ["Diagnóstico digital", "Mapeamento de processos", "Casos de uso", "Prototipagem", "Implementação", "Governança"],
+      "deliverables": ["Mapa de processos", "Backlog de casos de uso", "Protótipos", "Diretrizes de uso de IA", "Plano de capacitação"],
+      "benefits": ["Investimento guiado por valor", "Protótipos antes de compras grandes", "Equipes preparadas"],
+      "link": "consulting.html#digital-ai"
+    },
+    {
+      "id": "market-intelligence", "n": "S7", "title": "Market Intelligence & Business Development", "pillar": "var(--p2)",
+      "short": "Mercado, oportunidades, parcerias, concorrência e estratégia de negócios.",
+      "problem": "O produto ou serviço existe, mas falta clareza sobre mercado-alvo, posicionamento e parceiros para crescer.",
+      "audience": ["Empresas de tecnologia", "Startups", "Unidades de negócio de instituições"],
+      "objective": "Mapear mercado e stakeholders e transformar oportunidades em plano comercial e de parcerias.",
+      "approach": "Inteligência de mercado combinada com prospecção e articulação com o ecossistema.",
+      "steps": ["Market map", "Análise competitiva", "Stakeholders", "Modelagem", "Posicionamento", "Roadmap comercial"],
+      "deliverables": ["Market Map", "Benchmarking", "Matriz de stakeholders", "Business Model Canvas", "Roadmap comercial", "Plano de parcerias"],
+      "benefits": ["Foco comercial", "Parcerias com critério", "Narrativa de valor consistente"],
+      "link": "consulting.html#business"
+    }
+  ]
+}

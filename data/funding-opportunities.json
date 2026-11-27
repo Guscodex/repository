@@ -1,0 +1,422 @@
+{
+  "_meta": {
+    "status": "DEMONSTRATIVO",
+    "note": "Fichas de referência de instrumentos de fomento. Prazos, valores e regras mudam a cada chamada: sempre consultar o edital ou a página oficial. Os campos 'stage' e 'fit' são simulações para demonstrar o pipeline e a análise de aderência, não captações reais.",
+    "reviewed": "2026-11"
+  },
+  "instrumentTypes": [
+    {
+      "id": "nr",
+      "label": "Não reembolsável",
+      "desc": "Subvenção econômica e chamadas em que o recurso não retorna ao financiador. Costuma exigir contrapartida."
+    },
+    {
+      "id": "credito",
+      "label": "Crédito",
+      "desc": "Financiamento reembolsável com condições diferenciadas para inovação."
+    },
+    {
+      "id": "fiscal",
+      "label": "Incentivo fiscal",
+      "desc": "Redução de tributos sobre gastos com P&D, como na Lei do Bem."
+    },
+    {
+      "id": "coop",
+      "label": "Cooperação ICT-empresa",
+      "desc": "Projetos de P&D compartilhados com universidades e centros de pesquisa."
+    },
+    {
+      "id": "invest",
+      "label": "Investimento",
+      "desc": "Fundos de venture capital, CVC e investimento-anjo, em troca de participação."
+    },
+    {
+      "id": "programa",
+      "label": "Programas e editais",
+      "desc": "Programas públicos e privados de inovação, aceleração e desafios."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FINEP",
+      "type": "nr",
+      "also": [
+        "credito"
+      ],
+      "desc": "Financiadora de Estudos e Projetos. Opera subvenção econômica, crédito e chamadas temáticas.",
+      "url": "https://www.finep.gov.br"
+    },
+    {
+      "name": "BNDES",
+      "type": "credito",
+      "also": [
+        "nr",
+        "invest"
+      ],
+      "desc": "Linhas de financiamento à inovação e programas específicos.",
+      "url": "https://www.bndes.gov.br"
+    },
+    {
+      "name": "EMBRAPII",
+      "type": "coop",
+      "also": [],
+      "desc": "Cofinanciamento de projetos de PD&I entre empresas e Unidades EMBRAPII.",
+      "url": "https://embrapii.org.br"
+    },
+    {
+      "name": "CNPq",
+      "type": "programa",
+      "also": [
+        "nr"
+      ],
+      "desc": "Chamadas de pesquisa, bolsas e programas de formação para CT&I.",
+      "url": "https://www.gov.br/cnpq/pt-br"
+    },
+    {
+      "name": "FAPESP",
+      "type": "nr",
+      "also": [
+        "programa"
+      ],
+      "desc": "Fundação de amparo à pesquisa de SP. Inclui o PIPE para pequenas empresas.",
+      "url": "https://fapesp.br"
+    },
+    {
+      "name": "Fundações estaduais (FAPs)",
+      "type": "nr",
+      "also": [
+        "programa"
+      ],
+      "desc": "Cada estado tem sua FAP, com editais próprios de pesquisa e inovação.",
+      "url": "https://confap.org.br"
+    },
+    {
+      "name": "Lei do Bem",
+      "type": "fiscal",
+      "also": [],
+      "desc": "Lei nº 11.196/2005. Incentivos fiscais a empresas que investem em P&D.",
+      "url": "https://www.gov.br/mcti/pt-br"
+    },
+    {
+      "name": "Fundos e CVC",
+      "type": "invest",
+      "also": [],
+      "desc": "Venture capital, corporate venture capital e investimento-anjo.",
+      "url": null
+    },
+    {
+      "name": "Programas do Sistema Indústria",
+      "type": "programa",
+      "also": [
+        "nr",
+        "coop"
+      ],
+      "desc": "Editais e programas de inovação para a indústria, com ICTs do SENAI.",
+      "url": "https://www.portaldaindustria.com.br"
+    }
+  ],
+  "pipelineStages": [
+    "Identificada",
+    "Em análise",
+    "Elegibilidade",
+    "Projeto em estruturação",
+    "Documentação",
+    "Submissão",
+    "Avaliação",
+    "Aprovação",
+    "Contratação",
+    "Execução",
+    "Prestação de contas",
+    "Encerramento"
+  ],
+  "items": [
+    {
+      "id": "finep-subvencao",
+      "program": "Subvenção Econômica à Inovação",
+      "institution": "FINEP",
+      "modality": "Não reembolsável",
+      "type": "nr",
+      "audience": "Empresas brasileiras",
+      "objective": "Compartilhar custos e riscos de atividades de inovação em empresas.",
+      "eligibility": "Definida em cada chamada pública (porte, tempo de constituição, temas, regiões).",
+      "sectors": [
+        "Definidos por chamada temática"
+      ],
+      "requirements": [
+        "Projeto com inovação e risco tecnológico",
+        "Plano de trabalho e orçamento",
+        "Regularidade fiscal"
+      ],
+      "deadline": "Conforme chamada vigente",
+      "values": "Conforme chamada vigente",
+      "counterpart": "Exigida, em percentual definido na chamada",
+      "documents": [
+        "Proposta no sistema da FINEP",
+        "Documentos societários",
+        "Certidões"
+      ],
+      "url": "https://www.finep.gov.br",
+      "status": "Monitorar chamadas",
+      "stage": "Em análise",
+      "fit": 3,
+      "relatedProjects": []
+    },
+    {
+      "id": "finep-credito",
+      "program": "Crédito para inovação",
+      "institution": "FINEP",
+      "modality": "Reembolsável",
+      "type": "credito",
+      "audience": "Empresas com plano de inovação",
+      "objective": "Financiar planos e projetos de inovação com condições diferenciadas.",
+      "eligibility": "Análise de crédito e de mérito do plano de inovação, conforme a linha.",
+      "sectors": [
+        "Diversos"
+      ],
+      "requirements": [
+        "Plano estratégico de inovação",
+        "Capacidade de pagamento",
+        "Garantias"
+      ],
+      "deadline": "Fluxo contínuo, conforme a linha",
+      "values": "Conforme a linha e a análise de crédito",
+      "counterpart": "Conforme a linha",
+      "documents": [
+        "Consulta prévia",
+        "Demonstrações financeiras",
+        "Plano de inovação"
+      ],
+      "url": "https://www.finep.gov.br",
+      "status": "Fluxo contínuo",
+      "stage": "Identificada",
+      "fit": 2,
+      "relatedProjects": []
+    },
+    {
+      "id": "embrapii",
+      "program": "Projetos de PD&I com Unidades EMBRAPII",
+      "institution": "EMBRAPII",
+      "modality": "Cooperação ICT-empresa",
+      "type": "coop",
+      "audience": "Empresas com desafio tecnológico",
+      "objective": "Desenvolver soluções com risco tecnológico em parceria com uma Unidade EMBRAPII credenciada.",
+      "eligibility": "Projeto negociado diretamente com uma Unidade EMBRAPII da área tecnológica do desafio.",
+      "sectors": [
+        "Conforme competência da Unidade"
+      ],
+      "requirements": [
+        "Desafio tecnológico definido",
+        "Plano de projeto com a Unidade",
+        "Aporte da empresa"
+      ],
+      "deadline": "Fluxo contínuo",
+      "values": "Cofinanciamento repartido entre empresa, Unidade e EMBRAPII; percentuais variam por modalidade",
+      "counterpart": "Aporte financeiro da empresa",
+      "documents": [
+        "Plano de projeto",
+        "Contrato com a Unidade"
+      ],
+      "url": "https://embrapii.org.br",
+      "status": "Fluxo contínuo",
+      "stage": "Elegibilidade",
+      "fit": 4,
+      "relatedProjects": []
+    },
+    {
+      "id": "fapesp-pipe",
+      "program": "PIPE · Pesquisa Inovativa em Pequenas Empresas",
+      "institution": "FAPESP",
+      "modality": "Não reembolsável",
+      "type": "nr",
+      "audience": "Pequenas empresas sediadas no estado de São Paulo",
+      "objective": "Apoiar pesquisa científica e tecnológica em pequenas empresas, em fases de viabilidade e desenvolvimento.",
+      "eligibility": "Empresa paulista que atenda aos critérios de porte e ao regulamento da chamada; pesquisador responsável vinculado à empresa.",
+      "sectors": [
+        "Todos os setores"
+      ],
+      "requirements": [
+        "Projeto de pesquisa com mérito científico e potencial comercial",
+        "Pesquisador responsável",
+        "Plano de trabalho"
+      ],
+      "deadline": "Ciclos definidos pela FAPESP",
+      "values": "Conforme fase e chamada",
+      "counterpart": "Conforme regulamento",
+      "documents": [
+        "Proposta no sistema SAGe",
+        "Documentos da empresa"
+      ],
+      "url": "https://fapesp.br/pipe",
+      "status": "Monitorar ciclos",
+      "stage": "Projeto em estruturação",
+      "fit": 4,
+      "relatedProjects": [
+        "baruk-bizdev"
+      ]
+    },
+    {
+      "id": "lei-do-bem",
+      "program": "Lei do Bem · incentivo fiscal a P&D",
+      "institution": "MCTI",
+      "modality": "Incentivo fiscal",
+      "type": "fiscal",
+      "audience": "Empresas no regime de Lucro Real que realizam P&D",
+      "objective": "Reduzir a carga tributária sobre dispêndios com pesquisa, desenvolvimento e inovação.",
+      "eligibility": "Lucro Real, lucro fiscal no período, regularidade fiscal e atividades que se enquadrem como P&D.",
+      "sectors": [
+        "Todos os setores"
+      ],
+      "requirements": [
+        "Projetos de P&D identificados",
+        "Controle de dispêndios",
+        "Prestação de informações anual ao MCTI (FORMP&D)"
+      ],
+      "deadline": "Prestação anual de informações, conforme calendário do MCTI",
+      "values": "Proporcional aos dispêndios elegíveis",
+      "counterpart": "Não se aplica",
+      "documents": [
+        "FORMP&D",
+        "Memória de cálculo",
+        "Evidências técnicas"
+      ],
+      "url": "https://www.gov.br/mcti/pt-br",
+      "status": "Anual",
+      "stage": "Documentação",
+      "fit": 3,
+      "relatedProjects": [
+        "jni-lei-do-bem"
+      ]
+    },
+    {
+      "id": "bndes-inovacao",
+      "program": "Linhas de apoio à inovação",
+      "institution": "BNDES",
+      "modality": "Reembolsável e programas específicos",
+      "type": "credito",
+      "audience": "Empresas de diversos portes",
+      "objective": "Financiar investimentos em inovação e modernização.",
+      "eligibility": "Conforme produto e agente financeiro.",
+      "sectors": [
+        "Diversos"
+      ],
+      "requirements": [
+        "Projeto de investimento",
+        "Análise de crédito"
+      ],
+      "deadline": "Conforme produto",
+      "values": "Conforme produto",
+      "counterpart": "Conforme produto",
+      "documents": [
+        "Solicitação de financiamento",
+        "Documentos financeiros"
+      ],
+      "url": "https://www.bndes.gov.br",
+      "status": "Fluxo contínuo",
+      "stage": "Identificada",
+      "fit": 2,
+      "relatedProjects": []
+    },
+    {
+      "id": "cnpq-chamadas",
+      "program": "Chamadas de CT&I e bolsas",
+      "institution": "CNPq",
+      "modality": "Não reembolsável / bolsas",
+      "type": "programa",
+      "audience": "Pesquisadores, ICTs e, em algumas chamadas, empresas",
+      "objective": "Apoiar pesquisa, formação e inserção de pesquisadores.",
+      "eligibility": "Definida em cada chamada.",
+      "sectors": [
+        "Conforme chamada"
+      ],
+      "requirements": [
+        "Proposta conforme chamada",
+        "Currículo Lattes atualizado"
+      ],
+      "deadline": "Conforme chamada",
+      "values": "Conforme chamada",
+      "counterpart": "Conforme chamada",
+      "documents": [
+        "Formulário de propostas online"
+      ],
+      "url": "https://www.gov.br/cnpq/pt-br",
+      "status": "Monitorar chamadas",
+      "stage": "Identificada",
+      "fit": 1,
+      "relatedProjects": []
+    },
+    {
+      "id": "sistema-industria",
+      "program": "Editais de inovação para a indústria",
+      "institution": "Sistema Indústria (SENAI/SESI)",
+      "modality": "Programa / cofinanciamento",
+      "type": "programa",
+      "audience": "Indústrias e startups com projetos executados por institutos SENAI/SESI",
+      "objective": "Desenvolver produtos, processos e serviços inovadores para a indústria.",
+      "eligibility": "Conforme edital vigente e categoria.",
+      "sectors": [
+        "Indústria"
+      ],
+      "requirements": [
+        "Parceria com instituto executor",
+        "Plano de projeto",
+        "Contrapartida da empresa"
+      ],
+      "deadline": "Conforme edital",
+      "values": "Conforme edital",
+      "counterpart": "Exigida, conforme categoria",
+      "documents": [
+        "Proposta conforme edital"
+      ],
+      "url": "https://www.portaldaindustria.com.br",
+      "status": "Monitorar editais",
+      "stage": "Em análise",
+      "fit": 4,
+      "relatedProjects": [
+        "brasil-mais-produtivo"
+      ]
+    }
+  ],
+  "fitQuestions": [
+    {
+      "id": "inovacao",
+      "q": "O projeto tem inovação real (produto, processo ou serviço novo ou significativamente melhorado)?",
+      "w": 3
+    },
+    {
+      "id": "risco",
+      "q": "Existe risco ou incerteza tecnológica a ser resolvida com P&D?",
+      "w": 3
+    },
+    {
+      "id": "escopo",
+      "q": "Escopo, cronograma e orçamento estão estruturados?",
+      "w": 2
+    },
+    {
+      "id": "contrapartida",
+      "q": "A organização consegue arcar com contrapartida financeira ou econômica?",
+      "w": 2
+    },
+    {
+      "id": "regularidade",
+      "q": "A organização está com regularidade fiscal e documental em dia?",
+      "w": 2
+    },
+    {
+      "id": "parceiro",
+      "q": "Há parceiro ICT (universidade, instituto) disposto a cooperar?",
+      "w": 1
+    },
+    {
+      "id": "equipe",
+      "q": "Há equipe técnica qualificada e dedicada ao projeto?",
+      "w": 2
+    },
+    {
+      "id": "lucroreal",
+      "q": "A empresa está no regime de Lucro Real com lucro fiscal no período?",
+      "w": 1,
+      "only": "fiscal"
+    }
+  ]
+}

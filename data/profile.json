@@ -1,0 +1,335 @@
+{
+  "_meta": {
+    "source": "CV_Gustavo_Vilela.pdf (2026)",
+    "rule": "Todo indicador traz 'source'. Não adicionar números sem evidência no currículo ou em documento verificável."
+  },
+  "name": "Gustavo Vilela Santos",
+  "location": "São Paulo, SP",
+  "headline": "Conecto estratégia, tecnologia e inovação para estruturar projetos, desenvolver oportunidades e transformar desafios em soluções.",
+  "subheadline": "Mais de cinco anos em gestão de projetos estratégicos, programas de inovação e transformação digital na indústria e no ecossistema de inovação. Hoje atuo em desenvolvimento de negócios e captação de oportunidades de fomento.",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/gustavovsantos/",
+    "github": "https://github.com/Guscodex",
+    "email": "gustavovilela58@gmail.com",
+    "cv": "assets/documents/CV_Gustavo_Vilela.pdf"
+  },
+  "metrics": [
+    {
+      "value": "5+",
+      "label": "anos em gestão de projetos estratégicos, transformação e inovação",
+      "source": "CV · Resumo profissional"
+    },
+    {
+      "value": "1.229",
+      "label": "competidores no Grand Prix Latam, com interlocução pelo estado de SP",
+      "source": "CV · SENAI-SP, 2024"
+    },
+    {
+      "value": "110",
+      "label": "colaboradores mobilizados no Inoovathon, 1º evento de inovação da Escola Online SENAI",
+      "source": "CV · SENAI-SP"
+    },
+    {
+      "value": "3",
+      "label": "esferas de governo em articulação institucional: municipal, estadual e federal",
+      "source": "CV · SENAI-RR"
+    },
+    {
+      "value": "5",
+      "label": "posições profissionais desde 2021, de web design a gestão de área e desenvolvimento de negócios",
+      "source": "CV · Experiência"
+    },
+    {
+      "value": "2",
+      "label": "pós-graduações: Gestão Pública (IFSC) e Agilidade, Startups e Gestão da Inovação (PUCPR)",
+      "source": "CV · Formação"
+    }
+  ],
+  "pillars": [
+    {
+      "code": "P1",
+      "title": "Innovation Consulting",
+      "color": "var(--p1)",
+      "text": "Diagnóstico, estratégia, inovação aberta e transformação digital com foco em problema, viabilidade e valor.",
+      "href": "consulting.html"
+    },
+    {
+      "code": "P2",
+      "title": "Project Management",
+      "color": "var(--p2)",
+      "text": "PMO, portfólio e programas com Scrum, Kanban e PMBOK. Governança, riscos, recursos e stakeholders.",
+      "href": "project-management.html"
+    },
+    {
+      "code": "P3",
+      "title": "Funding & Project Structuring",
+      "color": "var(--p3)",
+      "text": "Do desafio ao projeto financiável: escopo, plano de trabalho, aderência a instrumentos e pipeline de captação.",
+      "href": "funding.html"
+    },
+    {
+      "code": "P4",
+      "title": "Technology & AI",
+      "color": "var(--p4)",
+      "text": "Front-end, UX/UI e ferramentas de IA aplicadas a protótipos, automação e produtos digitais.",
+      "href": "innovation-lab.html"
+    }
+  ],
+  "areas": [
+    {
+      "code": "A1",
+      "title": "Consultoria de inovação",
+      "text": "Diagnóstico de maturidade, roadmap e governança.",
+      "href": "consulting.html"
+    },
+    {
+      "code": "A2",
+      "title": "Gestão de projetos",
+      "text": "Portfólio, PMO estratégico e metodologias híbridas.",
+      "href": "project-management.html"
+    },
+    {
+      "code": "A3",
+      "title": "Inovação aberta",
+      "text": "Desafios, scouting, maratonas e conexão com ecossistemas.",
+      "href": "consulting.html#open-innovation"
+    },
+    {
+      "code": "A4",
+      "title": "Desenvolvimento de negócios",
+      "text": "Prospecção, posicionamento, propostas e parcerias.",
+      "href": "consulting.html#business"
+    },
+    {
+      "code": "A5",
+      "title": "Captação de recursos",
+      "text": "Mapeamento de instrumentos, aderência e propostas.",
+      "href": "funding.html"
+    },
+    {
+      "code": "A6",
+      "title": "CPSI e inovação pública",
+      "text": "Desafios públicos e contratação de soluções inovadoras.",
+      "href": "cpsi.html"
+    },
+    {
+      "code": "A7",
+      "title": "Inteligência artificial",
+      "text": "Casos de uso, prototipagem e governança de IA.",
+      "href": "consulting.html#digital-ai"
+    },
+    {
+      "code": "A8",
+      "title": "Transformação digital",
+      "text": "Processos, sistemas, mudança e capacitação digital.",
+      "href": "consulting.html#digital-ai"
+    }
+  ],
+  "about": {
+    "narrative": [
+      {
+        "phase": "2020–2022",
+        "title": "Comunicação e produto digital",
+        "text": "Comecei pela formação técnica em Multimídia (SENAI) e em Produção de Áudio e Vídeo. No SENAI-SP, como Web Designer, criei experiências web e conteúdo audiovisual para cursos de educação online."
+      },
+      {
+        "phase": "2022–2024",
+        "title": "Tecnologia e gestão de projetos",
+        "text": "Na Escola de Educação Online do SENAI-SP, desenvolvi interfaces UX/UI em HTML, CSS, JavaScript e React.js e passei a gerir projetos com PMBOK, Agile, Scrum, Kanban e Asana. Coordenei o Inoovathon, primeiro evento de inovação da escola, com 110 colaboradores."
+      },
+      {
+        "phase": "2024–2025",
+        "title": "Inovação aberta e ecossistemas",
+        "text": "Fui Interlocutor de Inovação Aberta do Estado de SP no Programa SAGA SENAI de Inovação, formei mentores em Design Thinking em diversas unidades e fui interlocutor responsável pelo Grand Prix Latam, com 1.229 competidores."
+      },
+      {
+        "phase": "2025–2026",
+        "title": "Gestão de área e articulação institucional",
+        "text": "Como Gerente de Serviços em Tecnologia e Inovação no SENAI-RR, conduzi a reestruturação da área, a modernização de sistemas e a revisão de processos. Integrei o Comitê Estadual da Jornada Nacional de Inovação da Indústria (CNI), atuei como Embaixador da Lei do Bem junto à CNI e ao MCTI e me relacionei com as esferas municipal, estadual e federal."
+      },
+      {
+        "phase": "2026–hoje",
+        "title": "Negócios, mercado e funding",
+        "text": "Na Baruk Tecnologia e Inovação, atuo em desenvolvimento de negócios e representação comercial de produtos e plataformas digitais, com apoio à captação de oportunidades em inovação aberta, editais e chamadas públicas (FAPESP, FINEP, PDI)."
+      }
+    ],
+    "vision": "Inovação só gera valor quando vira projeto bem estruturado, com problema claro, governança, recursos e indicadores. Meu trabalho é fazer essa ponte entre a ideia, a organização que precisa executá-la e as fontes de recurso que podem viabilizá-la, seja em uma empresa, em uma instituição de educação e tecnologia ou no setor público.",
+    "interests": [
+      "Financiamento à inovação",
+      "Inovação pública e CPSI",
+      "IA aplicada a processos",
+      "Inovação aberta e ecossistemas",
+      "Educação tecnológica",
+      "Desenvolvimento industrial",
+      "Políticas públicas de CT&I",
+      "Desenvolvimento territorial"
+    ],
+    "education": [
+      {
+        "title": "Pós-graduação em Gestão Pública",
+        "org": "IFSC",
+        "period": "2025–2026"
+      },
+      {
+        "title": "Pós-graduação em Metodologias Ágeis, Modelo de Startup e Gestão da Inovação",
+        "org": "PUCPR",
+        "period": "2023–2024"
+      },
+      {
+        "title": "Graduação em Administração",
+        "org": "SEBRAE",
+        "period": "Em andamento"
+      },
+      {
+        "title": "Tecnólogo em Design Gráfico",
+        "org": "Universidade Anhembi Morumbi (UAM)",
+        "period": "2022–2023"
+      },
+      {
+        "title": "Técnico em Produção de Áudio e Vídeo",
+        "org": "",
+        "period": "2021–2022"
+      },
+      {
+        "title": "Técnico em Multimídia",
+        "org": "SENAI",
+        "period": "2020–2021"
+      }
+    ],
+    "certifications": [
+      {
+        "title": "Enterprise Design Thinking Practitioner",
+        "org": "IBM",
+        "year": "2023"
+      },
+      {
+        "title": "Fundamentals of Project Management",
+        "org": "Google",
+        "year": "2023"
+      },
+      {
+        "title": "Innovation Management",
+        "org": "",
+        "year": "2022"
+      }
+    ],
+    "recognitions": [
+      {
+        "title": "Prêmio de Reconhecimento Estadual",
+        "context": "Programa Brasil Mais Produtivo",
+        "year": "SENAI-RR"
+      },
+      {
+        "title": "Mentor",
+        "context": "NASA Space Apps Challenge",
+        "year": "2025"
+      },
+      {
+        "title": "Facilitador",
+        "context": "Climathon ADESAMPA",
+        "year": "2024"
+      },
+      {
+        "title": "Local Winner",
+        "context": "NASA Space Apps Challenge",
+        "year": "2023"
+      },
+      {
+        "title": "2º lugar",
+        "context": "Hackathon ADESAMPA 50+",
+        "year": "2023"
+      }
+    ],
+    "competencies": [
+      {
+        "group": "Gestão de programas e portfólio",
+        "items": [
+          "Múltiplos projetos simultâneos",
+          "Valor de negócio",
+          "Riscos",
+          "Recursos",
+          "Orçamentos",
+          "PMO estratégico",
+          "Governança"
+        ]
+      },
+      {
+        "group": "Estratégia e inovação",
+        "items": [
+          "Planejamento estratégico e financeiro",
+          "Inovação aberta",
+          "Design Thinking",
+          "UX/UI",
+          "Facilitação",
+          "Mentoria"
+        ]
+      },
+      {
+        "group": "Transformação e cultura digital",
+        "items": [
+          "Gestão da mudança",
+          "Business agility",
+          "Letramento e capacitação digital"
+        ]
+      },
+      {
+        "group": "Negócios e fomento",
+        "items": [
+          "Desenvolvimento de negócios",
+          "Planos de negócio",
+          "Posicionamento",
+          "Propostas comerciais",
+          "Editais e chamadas públicas",
+          "Lei do Bem"
+        ]
+      },
+      {
+        "group": "Articulação",
+        "items": [
+          "Alta liderança e comitês",
+          "Esfera municipal, estadual e federal",
+          "MDIC e MCTI",
+          "Ecossistema de inovação",
+          "Fornecedores e parceiros"
+        ]
+      }
+    ],
+    "methodologies": [
+      "Scrum",
+      "Kanban",
+      "SAFe",
+      "PMBOK",
+      "Metodologias híbridas",
+      "Design Thinking",
+      "Design Sprint"
+    ],
+    "technologies": [
+      "Jira",
+      "MS Project",
+      "Power BI",
+      "Confluence",
+      "Planner",
+      "Asana",
+      "Miro",
+      "Figma",
+      "Pacote Adobe",
+      "Google Analytics",
+      "HTML/CSS",
+      "JavaScript",
+      "React.js",
+      "Bootstrap",
+      "Claude Code",
+      "Gemini"
+    ],
+    "languages": [
+      {
+        "name": "Português",
+        "level": "Nativo"
+      },
+      {
+        "name": "Inglês",
+        "level": "Avançado (leitura, escrita e conversação)"
+      }
+    ]
+  }
+}

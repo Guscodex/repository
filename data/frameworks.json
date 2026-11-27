@@ -1,0 +1,101 @@
+{
+  "_meta": { "note": "Frameworks metodológicos autorais. São modelos de trabalho, não cases executados." },
+  "diagnostic": {
+    "dimensions": [
+      { "id": "cultura", "label": "Cultura de inovação", "question": "Experimentar e errar é aceito? Há tempo e espaço para novas ideias?" },
+      { "id": "estrategia", "label": "Estratégia", "question": "A inovação tem objetivos, foco temático e ligação com a estratégia do negócio?" },
+      { "id": "processos", "label": "Processos", "question": "Existe funil para captar, avaliar e priorizar ideias e projetos?" },
+      { "id": "tecnologia", "label": "Tecnologia e digital", "question": "Sistemas, dados e infraestrutura sustentam novas soluções?" },
+      { "id": "ia", "label": "Inteligência artificial", "question": "Há casos de uso mapeados, dados disponíveis e regras de uso de IA?" },
+      { "id": "pessoas", "label": "Pessoas e competências", "question": "As equipes têm competências para inovar e são capacitadas?" },
+      { "id": "governanca", "label": "Governança", "question": "Quem decide, com que critérios, orçamento e cadência?" },
+      { "id": "projetos", "label": "Gestão de projetos", "question": "Projetos têm escopo, cronograma, riscos e indicadores acompanhados?" },
+      { "id": "ecossistema", "label": "Ecossistema e parcerias", "question": "A organização se conecta a startups, ICTs, hubs e fornecedores?" },
+      { "id": "pdi", "label": "P&D e absorção tecnológica", "question": "Há capacidade de absorver, adaptar e desenvolver tecnologia?" },
+      { "id": "funding", "label": "Acesso a recursos", "question": "A organização conhece e usa instrumentos de fomento e incentivo?" }
+    ],
+    "levels": ["Inicial", "Reativo", "Estruturando", "Gerenciado", "Estratégico"],
+    "sample": { "cultura": 3, "estrategia": 2, "processos": 2, "tecnologia": 3, "ia": 1, "pessoas": 3, "governanca": 2, "projetos": 3, "ecossistema": 2, "pdi": 2, "funding": 1 },
+    "deliverables": ["Mapa de maturidade", "Diagnóstico organizacional", "Mapa de oportunidades", "Análise SWOT", "Identificação de gaps", "Priorização de iniciativas", "Recomendações", "Roadmap de inovação"],
+    "recommendations": {
+      "cultura": "Rodar um ciclo curto de desafios internos com patrocínio da liderança e reconhecimento público das ideias testadas.",
+      "estrategia": "Definir 3 a 5 temas prioritários de inovação ligados a metas do negócio, com responsáveis.",
+      "processos": "Criar um funil simples (ideia, avaliação, piloto, escala) com critérios e cadência de decisão.",
+      "tecnologia": "Mapear sistemas e dados críticos e identificar gargalos que impedem novos pilotos.",
+      "ia": "Levantar casos de uso por processo, avaliar dados disponíveis e publicar regras básicas de uso de IA.",
+      "pessoas": "Trilha de capacitação em métodos de inovação e letramento digital para equipes-chave.",
+      "governanca": "Instituir comitê de inovação com orçamento, critérios de priorização e rito mensal.",
+      "projetos": "Padronizar termo de abertura, cronograma, riscos e indicadores para todo projeto de inovação.",
+      "ecossistema": "Mapear startups, ICTs e hubs aderentes aos temas prioritários e iniciar um desafio piloto.",
+      "pdi": "Identificar desafios tecnológicos com risco e incerteza que justifiquem projetos de P&D com parceiros.",
+      "funding": "Mapear instrumentos aderentes (Lei do Bem, subvenção, crédito, EMBRAPII) e montar pipeline de captação."
+    }
+  },
+  "strategy": [
+    { "title": "Diagnóstico", "items": ["Maturidade atual", "Entrevistas com liderança", "Dados e evidências"], "outputs": ["Mapa de maturidade"] },
+    { "title": "Análise de cenário", "items": ["Tendências", "Concorrência", "Regulação", "Tecnologias emergentes"], "outputs": ["Radar de tendências"] },
+    { "title": "Oportunidades", "items": ["Dores e ganhos", "Lacunas de mercado", "Capacidades internas"], "outputs": ["Mapa de oportunidades"] },
+    { "title": "Objetivos", "items": ["Objetivos de inovação", "Ligação com metas do negócio", "Horizontes H1, H2, H3"], "outputs": ["Objetivos e metas"] },
+    { "title": "Priorização", "items": ["Impacto x esforço", "Risco", "Alinhamento estratégico", "Acesso a recursos"], "outputs": ["Matriz de priorização"] },
+    { "title": "Roadmap", "items": ["Sequenciamento", "Dependências", "Marcos", "Capacidade da equipe"], "outputs": ["Roadmap estratégico", "Portfólio de iniciativas"] },
+    { "title": "Indicadores", "items": ["Indicadores de esforço", "Indicadores de resultado", "Metas e linha de base"], "outputs": ["Painel de indicadores"] },
+    { "title": "Governança", "items": ["Papéis e responsabilidades", "Ritos de decisão", "Orçamento"], "outputs": ["Modelo de governança"] },
+    { "title": "Implementação", "items": ["Plano de 90 dias", "Gestão da mudança", "Comunicação"], "outputs": ["Plano de implementação"] }
+  ],
+  "openInnovation": {
+    "flow": [
+      { "t": "Challenge", "d": "Desafio de negócio claro e mensurável" },
+      { "t": "Scouting", "d": "Startups, ICTs, hubs e fornecedores" },
+      { "t": "Selection", "d": "Critérios, banca e shortlist" },
+      { "t": "Matchmaking", "d": "Conexão entre área dona e solução" },
+      { "t": "PoC", "d": "Prova de conceito com escopo e métricas" },
+      { "t": "Validation", "d": "Resultado técnico e de negócio" },
+      { "t": "Scale", "d": "Contratação, parceria ou integração" }
+    ],
+    "services": ["Identificação de desafios", "Mapeamento de startups", "Scouting tecnológico", "Mapeamento de soluções", "Conexão com universidades", "Conexão com centros de pesquisa", "Conexão com hubs de inovação", "Estruturação de desafios", "Programas de inovação aberta", "Provas de conceito", "Experimentação", "Parcerias", "Avaliação de soluções"]
+  },
+  "digitalAI": {
+    "principles": [
+      { "t": "Problema antes da ferramenta", "d": "Começar pelo processo, pela dor e pelo dado disponível, não pela tecnologia da moda." },
+      { "t": "Viabilidade", "d": "Avaliar dados, integração, custo, riscos e capacidade da equipe antes de prototipar." },
+      { "t": "Valor mensurável", "d": "Definir linha de base e indicador de sucesso para cada caso de uso." },
+      { "t": "Pessoas e governança", "d": "Capacitação, gestão da mudança e regras claras de uso responsável de IA." }
+    ],
+    "offer": ["Diagnóstico digital", "Mapeamento de processos", "Automação", "IA generativa", "Identificação de casos de uso", "Prototipagem", "Desenvolvimento de soluções", "Gestão da mudança", "Capacitação", "Governança de IA", "Avaliação de impacto"]
+  },
+  "business": {
+    "offer": ["Market Intelligence", "Mapeamento de mercado", "Análise competitiva", "Identificação de oportunidades", "Mapeamento de stakeholders", "Desenvolvimento de parcerias", "Prospecção estratégica", "Modelagem de negócios", "Validação de oportunidades", "Estratégia de posicionamento", "Análise de tendências"],
+    "deliverables": ["Market Map", "Benchmarking", "Relatório de inteligência", "Mapa de oportunidades", "Matriz de stakeholders", "Business Model Canvas", "Roadmap comercial", "Plano de parcerias"]
+  },
+  "structuring": [
+    { "code": "F1", "title": "Discovery", "color": "var(--p1)", "summary": "Entender o problema antes de desenhar a solução. Sem evidência, não há projeto.", "items": ["Identificação do problema", "Diagnóstico", "Contexto", "Stakeholders", "Necessidades", "Oportunidades", "Evidências"], "outputs": ["Problem statement", "Mapa de stakeholders", "Evidências"] },
+    { "code": "F2", "title": "Strategic Alignment", "color": "var(--p1)", "summary": "Ligar o projeto à estratégia da instituição e explicitar o valor esperado.", "items": ["Objetivos", "Alinhamento institucional", "Prioridades", "Impacto", "Proposta de valor", "Resultados esperados"], "outputs": ["Canvas de alinhamento", "Teoria da mudança"] },
+    { "code": "F3", "title": "Project Design", "color": "var(--p2)", "summary": "Transformar intenção em plano executável, com escopo, prazo, custo e risco.", "items": ["Escopo", "Plano de trabalho", "Work Breakdown Structure", "Cronograma", "Entregáveis", "Recursos", "Orçamento", "Indicadores", "Riscos", "Governança"], "outputs": ["Termo de abertura", "EAP/WBS", "Cronograma", "Orçamento", "Matriz de riscos"] },
+    { "code": "F4", "title": "Funding Strategy", "color": "var(--p3)", "summary": "Encontrar a fonte de recurso adequada e verificar, regra a regra, se o projeto é elegível.", "items": ["Mapeamento de financiadores", "Identificação de instrumentos", "Elegibilidade", "Análise de aderência", "Contrapartidas", "Parcerias", "Estratégia de captação"], "outputs": ["Matriz de aderência", "Pipeline de funding"] },
+    { "code": "F5", "title": "Implementation", "color": "var(--p2)", "summary": "Executar com controle, transparência e capacidade de corrigir a rota.", "items": ["Gestão", "Monitoramento", "Governança", "Gestão de riscos", "Controle de escopo", "Gestão de stakeholders", "Indicadores"], "outputs": ["Painel de acompanhamento", "Relatórios de status"] },
+    { "code": "F6", "title": "Impact & Evaluation", "color": "var(--p4)", "summary": "Medir o que mudou, prestar contas e decidir sobre continuidade e escala.", "items": ["Avaliação de resultados", "Indicadores", "Impacto", "Aprendizados", "Prestação de contas", "Sustentabilidade", "Escalabilidade"], "outputs": ["Relatório de impacto", "Lições aprendidas"] }
+  ],
+  "finep": [
+    { "title": "Oportunidade e elegibilidade", "items": ["Identificação de oportunidades", "Diagnóstico", "Análise de elegibilidade", "Leitura do edital ou da linha"], "note": "Cada instrumento, chamada e modalidade tem regras próprias. Nada é elegível por padrão." },
+    { "title": "Desafio tecnológico", "items": ["Identificação do desafio tecnológico", "Pesquisa e desenvolvimento", "Grau de inovação e risco tecnológico", "Definição de objetivos"] },
+    { "title": "Plano do projeto", "items": ["Escopo", "Plano de trabalho", "Cronograma", "Orçamento", "Recursos"] },
+    { "title": "Contrapartidas e parceiros", "items": ["Contrapartidas", "Parceiros (ICTs, empresas)", "Acordos de cooperação"] },
+    { "title": "Riscos e indicadores", "items": ["Riscos", "Indicadores", "Metas físicas e financeiras"] },
+    { "title": "Documentação e submissão", "items": ["Documentação", "Revisão", "Submissão"] },
+    { "title": "Execução e prestação de contas", "items": ["Monitoramento", "Gestão da execução", "Prestação de contas"] }
+  ],
+  "cpsi": [
+    { "code": "E1", "title": "Problem Discovery", "summary": "Partir do problema público e de evidências, não de uma solução pré-escolhida.", "items": ["Identificação de problemas públicos", "Diagnóstico", "Mapeamento de stakeholders", "Contextualização", "Evidências", "Identificação de necessidades"], "outputs": ["Ficha do problema"] },
+    { "code": "E2", "title": "Challenge Design", "summary": "Descrever o desafio e os resultados esperados, deixando espaço para soluções diferentes.", "items": ["Definição do desafio", "Escopo", "Requisitos", "Resultados esperados", "Indicadores", "Critérios de avaliação"], "outputs": ["Declaração do desafio"], "note": "Na LC 182/2021, o edital pode restringir-se à indicação do problema e dos resultados esperados, sem descrever a solução." },
+    { "code": "E3", "title": "Market Intelligence", "summary": "Verificar se há soluções no mercado e qual o nível de maturidade delas.", "items": ["Pesquisa de mercado", "Mapeamento de startups", "Mapeamento de tecnologias", "Identificação de soluções", "Benchmarking"], "outputs": ["Mapa de soluções"] },
+    { "code": "E4", "title": "Procurement Structuring", "summary": "Escolher e estruturar o instrumento adequado, com apoio jurídico e técnico.", "items": ["Estruturação do instrumento", "Planejamento", "Documentação", "Critérios", "Requisitos", "Governança", "Avaliação jurídica e técnica"], "outputs": ["Minuta de edital", "Matriz de critérios"] },
+    { "code": "E5", "title": "Selection", "summary": "Divulgar, receber e avaliar propostas com comissão e critérios definidos.", "items": ["Divulgação", "Inscrição", "Avaliação", "Seleção", "Negociação"], "outputs": ["Ata de julgamento"], "note": "A LC 182/2021 prevê comissão especial de, no mínimo, 3 pessoas de reputação ilibada e reconhecido conhecimento no assunto, sendo 1 servidor do órgão contratante e 1 professor de instituição pública de educação superior na área." },
+    { "code": "E6", "title": "Experimentation", "summary": "Testar a solução em ambiente real, com plano, métricas e acompanhamento.", "items": ["Planejamento da PoC", "Testes", "Monitoramento", "Métricas", "Avaliação"], "outputs": ["Plano de teste", "Relatórios de PoC"], "note": "O CPSI tem vigência limitada a 12 meses, prorrogável por mais 12, conforme a LC 182/2021." },
+    { "code": "E7", "title": "Evaluation & Scaling", "summary": "Avaliar resultados e decidir sobre continuidade conforme a legislação aplicável.", "items": ["Resultados", "Viabilidade", "Aprendizados", "Escalabilidade", "Possibilidades de continuidade", "Avaliação de contratação subsequente"], "outputs": ["Relatório final", "Decisão de continuidade"], "note": "Encerrado o CPSI, a LC 182/2021 permite celebrar contrato de fornecimento com a mesma contratada, sem nova licitação, observadas as condições da lei (vigência de até 24 meses, prorrogável por igual período)." }
+  ],
+  "legal": [
+    { "t": "Lei Complementar nº 182/2021", "d": "Marco Legal das Startups e do Empreendedorismo Inovador. Os artigos 12 a 15 tratam da contratação de soluções inovadoras pelo Estado, com licitação em modalidade especial e o Contrato Público para Solução Inovadora (CPSI).", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp182.htm" },
+    { "t": "Lei nº 14.133/2021", "d": "Nova Lei de Licitações e Contratos. Base para planejamento da contratação, governança e instrumentos como o diálogo competitivo, que pode ser adequado a objetos que envolvam inovação.", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm" },
+    { "t": "Lei nº 10.973/2004", "d": "Lei de Inovação. Prevê, entre outros, a encomenda tecnológica, instrumento distinto do CPSI para problemas que exigem P&D com risco tecnológico.", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l10.973.htm" }
+  ]
+}

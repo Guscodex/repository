@@ -1,0 +1,188 @@
+{
+  "_meta": {
+    "source": "CV_Gustavo_Vilela.pdf",
+    "rule": "Responsabilidades e resultados transcritos/condensados do currículo. 'results' vazio = sem resultado documentado."
+  },
+  "items": [
+    {
+      "id": "baruk",
+      "org": "Baruk Tecnologia e Inovação",
+      "role": "Consultor de Desenvolvimento de Negócios & Representante Comercial",
+      "start": "2026-05",
+      "end": null,
+      "period": "05/2026 – atual",
+      "sector": "Empresa de tecnologia",
+      "context": "Empresa com portfólio de produtos e plataformas digitais em fase de estruturação e expansão de mercados.",
+      "responsibilities": [
+        "Desenvolvimento de negócios e representação comercial do portfólio de produtos e plataformas digitais.",
+        "Planejamento e execução de estratégias comerciais, prospecção e desenvolvimento de oportunidades alinhadas aos objetivos da empresa.",
+        "Articulação com clientes, parceiros, investidores, aceleradoras e demais agentes do ecossistema de inovação.",
+        "Apoio à captação de oportunidades em programas de inovação aberta, editais, chamadas públicas e projetos cooperados (FAPESP, FINEP, PDI).",
+        "Elaboração de planos de negócios, estratégias de posicionamento, propostas e materiais de apoio à comercialização."
+      ],
+      "projects": [
+        "baruk-bizdev"
+      ],
+      "results": [],
+      "competencies": [
+        "Desenvolvimento de negócios",
+        "Prospecção estratégica",
+        "Posicionamento",
+        "Captação de recursos",
+        "Articulação com ecossistema"
+      ],
+      "methodologies": [
+        "Plano de negócios",
+        "Planejamento comercial"
+      ],
+      "technologies": []
+    },
+    {
+      "id": "senai-rr",
+      "org": "SENAI Roraima",
+      "role": "Gerente de Serviços em Tecnologia e Inovação",
+      "start": "2025-08",
+      "end": "2026-04",
+      "period": "08/2025 – 04/2026",
+      "sector": "Educação profissional, tecnologia e indústria",
+      "context": "Área de Tecnologia e Inovação com fragilidades operacionais, que exigia reorganização para estabilizar serviços.",
+      "responsibilities": [
+        "Gestão estratégica e operacional da área de Tecnologia e Inovação: cronogramas, recursos e prioridades.",
+        "Condução da reestruturação da área: reorganização de fluxos de trabalho, redefinição de processos e estabilização de serviços.",
+        "Coordenação de iniciativas de modernização de sistemas e revisão de processos internos.",
+        "Articulação e interlocução com as esferas municipal, estadual e federal, incluindo relacionamento institucional com MDIC e MCTI."
+      ],
+      "projects": [
+        "reestruturacao-senai-rr",
+        "brasil-mais-produtivo",
+        "jni-lei-do-bem"
+      ],
+      "results": [
+        "Área reestruturada, com fluxos reorganizados, processos redefinidos e serviços estabilizados.",
+        "Reconhecimento por projetos de consultoria tecnológica no Programa Brasil Mais Produtivo.",
+        "Membro do Comitê Estadual da Jornada Nacional de Inovação da Indústria (CNI).",
+        "Embaixador da Lei do Bem junto à CNI e ao MCTI."
+      ],
+      "competencies": [
+        "Gestão de área",
+        "Reestruturação",
+        "Governança",
+        "Articulação institucional",
+        "Inovação pública"
+      ],
+      "methodologies": [
+        "Revisão de processos",
+        "Gestão da mudança"
+      ],
+      "technologies": []
+    },
+    {
+      "id": "senai-sp-oi",
+      "org": "SENAI São Paulo",
+      "role": "Apoio Técnico Especialista em Inovação Aberta UX",
+      "start": "2024-08",
+      "end": "2025-08",
+      "period": "08/2024 – 08/2025",
+      "sector": "Educação profissional e inovação",
+      "context": "Rede estadual de unidades do SENAI-SP no Programa SAGA SENAI de Inovação, com maratonas, hackathons e competições de inovação.",
+      "responsibilities": [
+        "Interlocutor de Inovação Aberta do Estado de SP no Programa SAGA SENAI de Inovação.",
+        "Formação de mentores em Design Thinking e Inovação em diversas unidades do estado, capacitando facilitadores para maratonas e hackathons.",
+        "Mentoria técnica e estratégica em maratonas de inovação (EXPOMAFE – Desafio de Ideias).",
+        "Interlocutor responsável pelo Grand Prix Latam."
+      ],
+      "projects": [
+        "saga-senai",
+        "grand-prix-latam",
+        "formacao-mentores"
+      ],
+      "results": [
+        "Grand Prix Latam com 1.229 competidores, uma das maiores edições do país em 2024.",
+        "Mentores formados em Design Thinking e Inovação em diversas unidades do estado."
+      ],
+      "competencies": [
+        "Inovação aberta",
+        "Facilitação",
+        "Mentoria",
+        "Gestão de stakeholders",
+        "Ecossistemas"
+      ],
+      "methodologies": [
+        "Design Thinking",
+        "Hackathons e maratonas de inovação"
+      ],
+      "technologies": []
+    },
+    {
+      "id": "senai-sp-online",
+      "org": "SENAI São Paulo · Escola de Educação Online",
+      "role": "Desenvolvedor Front-End / Gestão de Projetos",
+      "start": "2022-08",
+      "end": "2024-08",
+      "period": "08/2022 – 08/2024",
+      "sector": "Educação a distância e tecnologia",
+      "context": "Escola de educação online com sistemas internos e cursos EAD em produção contínua.",
+      "responsibilities": [
+        "Gestão de projetos com PMBOK, Agile e Scrum no escopo diário, com Kanban e Asana.",
+        "Desenvolvimento de interfaces UX/UI para sistemas internos e cursos EAD (HTML, CSS, JavaScript, React.js).",
+        "Coordenação do Inoovathon, 1º evento de inovação da Escola Online SENAI."
+      ],
+      "projects": [
+        "inoovathon",
+        "interfaces-ead"
+      ],
+      "results": [
+        "Inoovathon com 110 colaboradores, tratando desafios de comunicação interna e otimizando fluxos."
+      ],
+      "competencies": [
+        "Gestão de projetos",
+        "Front-end",
+        "UX/UI",
+        "Coordenação de eventos de inovação"
+      ],
+      "methodologies": [
+        "PMBOK",
+        "Agile",
+        "Scrum",
+        "Kanban"
+      ],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "Asana"
+      ]
+    },
+    {
+      "id": "senai-sp-web",
+      "org": "SENAI São Paulo",
+      "role": "Web Designer",
+      "start": "2021-11",
+      "end": "2022-07",
+      "period": "11/2021 – 07/2022",
+      "sector": "Educação a distância",
+      "context": "Produção de cursos de educação online.",
+      "responsibilities": [
+        "Criação de experiências web para cursos de educação online (HTML, CSS, JavaScript, Bootstrap).",
+        "Produção de conteúdo audiovisual para a plataforma EAD."
+      ],
+      "projects": [
+        "interfaces-ead"
+      ],
+      "results": [],
+      "competencies": [
+        "Web design",
+        "Produção audiovisual",
+        "Design instrucional digital"
+      ],
+      "methodologies": [],
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Bootstrap"
+      ]
+    }
+  ]
+}

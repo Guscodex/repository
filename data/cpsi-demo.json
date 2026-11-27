@@ -1,0 +1,11 @@
+{
+  "_meta": { "status": "DADOS DE DEMONSTRAÇÃO", "note": "Órgão, desafios e números fictícios, criados para demonstrar o acompanhamento de desafios de inovação pública." },
+  "org": "Município Exemplo (fictício)",
+  "challenges": [
+    { "id": "D-01", "title": "Reduzir filas na regulação de consultas especializadas", "area": "Saúde", "stage": 6, "stageLabel": "Experimentation", "status": "ok", "statusLabel": "PoC em andamento", "proposals": 14, "kpi": "Tempo médio de espera", "baseline": "Linha de base em levantamento", "months": "Mês 4 de 12" },
+    { "id": "D-02", "title": "Monitorar pontos de alagamento em tempo real", "area": "Defesa civil", "stage": 4, "stageLabel": "Procurement Structuring", "status": "warn", "statusLabel": "Aguardando parecer jurídico", "proposals": null, "kpi": "Tempo de alerta à população", "baseline": "A definir", "months": "—" },
+    { "id": "D-03", "title": "Diminuir evasão na educação de jovens e adultos", "area": "Educação", "stage": 3, "stageLabel": "Market Intelligence", "status": "info", "statusLabel": "Mapeando soluções", "proposals": null, "kpi": "Taxa de permanência", "baseline": "A definir", "months": "—" },
+    { "id": "D-04", "title": "Otimizar rotas da coleta seletiva", "area": "Serviços urbanos", "stage": 7, "stageLabel": "Evaluation & Scaling", "status": "ok", "statusLabel": "Avaliando continuidade", "proposals": 9, "kpi": "Km rodados por tonelada", "baseline": "Registrada", "months": "Mês 12 de 12" },
+    { "id": "D-05", "title": "Simplificar abertura de empresas de baixo risco", "area": "Desenvolvimento econômico", "stage": 2, "stageLabel": "Challenge Design", "status": "idle", "statusLabel": "Redigindo desafio", "proposals": null, "kpi": "Dias para abertura", "baseline": "A definir", "months": "—" }
+  ]
+}

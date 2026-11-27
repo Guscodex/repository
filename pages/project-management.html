@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Project Management · Gustavo Vilela Santos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Dashboard demonstrativo de gestão de portfólio: status, Gantt, Kanban, riscos, orçamento, funding e indicadores.">
+<meta name="author" content="Gustavo Vilela Santos">
+<meta property="og:title" content="Project Management · Gustavo Vilela Santos">
+<meta property="og:description" content="Dashboard demonstrativo de gestão de portfólio: status, Gantt, Kanban, riscos, orçamento, funding e indicadores.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f4f5f2">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/components.css"><link rel="stylesheet" href="../css/styles.css"><link rel="stylesheet" href="../css/responsive.css">
+<script>try{var t=JSON.parse(localStorage.getItem('gvs:theme'));if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body data-root="../" data-page="project-management">
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header id="site-header"></header>
+<noscript><div class="container" style="padding-block:16px">Este site usa JavaScript para navegação e conteúdos dinâmicos. <a href="../assets/documents/CV_Gustavo_Vilela.pdf">Baixe o currículo em PDF</a>.</div></noscript>
+<main id="conteudo" tabindex="-1">
+<section class="page-hero"><div class="container"><nav class="breadcrumb" aria-label="Trilha"><a href="../index.html">Início</a><span aria-hidden="true">/</span><span>Project Management</span></nav><span class="eyebrow">Project Management · Gestão de portfólio</span><h1>Um painel para decidir sobre o portfólio</h1><p class="lead">Visão integrada de status, cronograma, Kanban, entregáveis, riscos, orçamento, funding, stakeholders, indicadores e marcos. Reflete a prática de PMO estratégico com Scrum, Kanban e PMBOK.</p></div></section>
+<div class="container" style="margin-top:var(--s5)"><div class="demo-banner" role="note"><strong>Dados de demonstração.</strong><span>Portfólio fictício. Projetos, valores e organizações não são reais. Mudanças no Kanban ficam salvas só neste navegador.</span></div></div>
+<section class="section section--tight"><div class="container stack-lg">
+  <div class="stack" style="gap:var(--s3)"><span class="eyebrow">Portfolio overview</span><div class="kpis" id="pm-kpis"></div></div>
+  <div class="grid-2">
+    <div class="card"><span class="eyebrow">Project status</span><div class="row" id="pm-donut" style="gap:var(--s5);flex-wrap:nowrap"></div></div>
+    <div class="card"><span class="eyebrow">Budget · planejado x executado</span><div id="pm-budget"></div></div>
+  </div>
+  <div class="stack" style="gap:var(--s3)"><div class="row" style="justify-content:space-between"><span class="eyebrow">Projetos</span><div class="filter-row" id="pm-filter" role="group" aria-label="Filtrar por status"><button type="button" class="chip" data-v="all">Todos</button><button type="button" class="chip" data-v="ok">No prazo</button><button type="button" class="chip" data-v="warn">Atenção</button><button type="button" class="chip" data-v="risk">Em risco</button><button type="button" class="chip" data-v="info">Em estruturação</button><button type="button" class="chip" data-v="idle">Planejado</button></div></div><div class="table-wrap" id="pm-table"></div></div>
+</div></section>
+<section class="section section--band section--tight"><div class="container" data-tabs="pm">
+  <div class="tablist" role="tablist" aria-label="Visões do portfólio">
+    <button class="tab" role="tab" id="t-timeline" aria-controls="p-timeline" aria-selected="true">Timeline e marcos</button>
+    <button class="tab" role="tab" id="t-kanban" aria-controls="p-kanban" aria-selected="false" tabindex="-1">Kanban</button>
+    <button class="tab" role="tab" id="t-risks" aria-controls="p-risks" aria-selected="false" tabindex="-1">Riscos</button>
+    <button class="tab" role="tab" id="t-more" aria-controls="p-more" aria-selected="false" tabindex="-1">Entregáveis, funding e stakeholders</button>
+  </div>
+  <div class="tabpanel" role="tabpanel" id="p-timeline" aria-labelledby="t-timeline" tabindex="0" style="padding-top:var(--s5)"><div class="stack-lg"><div class="gantt-wrap" id="pm-gantt"></div><div class="stack"><span class="eyebrow">Milestones</span><ul id="pm-milestones" class="stack" style="gap:6px;list-style:none;padding:0"></ul></div></div></div>
+  <div class="tabpanel" role="tabpanel" id="p-kanban" aria-labelledby="t-kanban" tabindex="0" hidden style="padding-top:var(--s5)"><div class="row" style="justify-content:flex-end;margin-bottom:var(--s3)"><button class="btn btn--ghost btn--sm" type="button" id="pm-reset">Restaurar quadro</button></div><div class="kanban" id="pm-kanban"></div></div>
+  <div class="tabpanel" role="tabpanel" id="p-risks" aria-labelledby="t-risks" tabindex="0" hidden style="padding-top:var(--s5)"><div class="split"><div id="pm-risk-matrix"></div><div class="table-wrap" id="pm-risks"></div></div></div>
+  <div class="tabpanel" role="tabpanel" id="p-more" aria-labelledby="t-more" tabindex="0" hidden style="padding-top:var(--s5)"><div class="grid-2"><div class="card"><span class="eyebrow">Deliverables</span><ul id="pm-deliverables" style="list-style:none;padding:0;margin:0"></ul></div><div class="stack-lg"><div class="card"><span class="eyebrow">Funding por fonte</span><div id="pm-funding"></div></div><div class="grid-2"><div class="card"><span class="eyebrow">Stakeholders</span><ul id="pm-stakeholders" style="list-style:none;padding:0;margin:0;font-size:var(--fs-sm)"></ul></div><div class="card"><span class="eyebrow">Indicators</span><ul id="pm-indicators" style="list-style:none;padding:0;margin:0;font-size:var(--fs-sm)"></ul></div></div></div></div></div>
+</div></section>
+
+</main>
+<footer id="site-footer"></footer>
+<script src="../js/main.js" defer></script><script src="../js/project-management.js" defer></script>
+</body>
+</html>

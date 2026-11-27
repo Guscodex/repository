@@ -1,0 +1,41 @@
+{
+  "_meta": { "status": "DADOS DE DEMONSTRAÇÃO", "note": "Portfólio fictício para demonstrar a interface de gestão. Nenhum projeto, valor ou organização é real." },
+  "period": { "start": "2026-01", "months": ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"] },
+  "projects": [
+    { "id": "P-101", "name": "Programa de desafios internos", "pillar": "Inovação", "status": "ok", "statusLabel": "No prazo", "progress": 72, "start": 1, "end": 8, "budget": 180000, "spent": 121000, "funding": "Recursos próprios", "owner": "Área de Inovação", "stakeholders": ["Diretoria", "RH", "Operações"], "indicator": "Ideias avaliadas no funil", "milestones": [{ "m": 3, "t": "Lançamento" }, { "m": 8, "t": "Demo day" }] },
+    { "id": "P-102", "name": "Piloto de IA no atendimento", "pillar": "Tecnologia & IA", "status": "warn", "statusLabel": "Atenção", "progress": 45, "start": 3, "end": 10, "budget": 240000, "spent": 138000, "funding": "Recursos próprios", "owner": "TI", "stakeholders": ["Atendimento", "Jurídico", "TI"], "indicator": "Tempo médio de resposta", "milestones": [{ "m": 5, "t": "PoC" }, { "m": 10, "t": "Decisão de escala" }] },
+    { "id": "P-103", "name": "Proposta para subvenção", "pillar": "Funding", "status": "info", "statusLabel": "Em estruturação", "progress": 30, "start": 4, "end": 7, "budget": 60000, "spent": 18000, "funding": "Chamada pública (simulada)", "owner": "PMO", "stakeholders": ["P&D", "Financeiro", "ICT parceira"], "indicator": "Itens de elegibilidade atendidos", "milestones": [{ "m": 6, "t": "Submissão" }] },
+    { "id": "P-104", "name": "Modernização do ERP", "pillar": "Transformação digital", "status": "risk", "statusLabel": "Em risco", "progress": 38, "start": 1, "end": 12, "budget": 520000, "spent": 310000, "funding": "Crédito (simulado)", "owner": "TI", "stakeholders": ["Financeiro", "Suprimentos", "Fornecedor"], "indicator": "Processos migrados", "milestones": [{ "m": 6, "t": "Go-live fase 1" }, { "m": 12, "t": "Go-live final" }] },
+    { "id": "P-105", "name": "Desafio de inovação aberta", "pillar": "Inovação aberta", "status": "ok", "statusLabel": "No prazo", "progress": 60, "start": 5, "end": 11, "budget": 150000, "spent": 70000, "funding": "Parceria (simulada)", "owner": "Área de Inovação", "stakeholders": ["Startups", "Hub regional", "Produção"], "indicator": "PoCs iniciadas", "milestones": [{ "m": 7, "t": "Seleção" }, { "m": 11, "t": "Resultados das PoCs" }] },
+    { "id": "P-106", "name": "Trilha de letramento digital", "pillar": "Pessoas", "status": "idle", "statusLabel": "Planejado", "progress": 5, "start": 9, "end": 12, "budget": 45000, "spent": 0, "funding": "Recursos próprios", "owner": "RH", "stakeholders": ["RH", "Lideranças"], "indicator": "Colaboradores capacitados", "milestones": [{ "m": 9, "t": "Kick-off" }] }
+  ],
+  "kanban": {
+    "columns": ["Backlog", "Em andamento", "Em revisão", "Concluído"],
+    "cards": [
+      { "id": "T1", "t": "Definir critérios de avaliação de ideias", "p": "P-101", "col": "Concluído", "due": "Mar" },
+      { "id": "T2", "t": "Mapear base de conhecimento do atendimento", "p": "P-102", "col": "Em andamento", "due": "Mai" },
+      { "id": "T3", "t": "Parecer jurídico sobre uso de dados", "p": "P-102", "col": "Em revisão", "due": "Mai" },
+      { "id": "T4", "t": "Checklist de elegibilidade da chamada", "p": "P-103", "col": "Em andamento", "due": "Abr" },
+      { "id": "T5", "t": "Orçamento detalhado por rubrica", "p": "P-103", "col": "Backlog", "due": "Mai" },
+      { "id": "T6", "t": "Plano de contingência da migração", "p": "P-104", "col": "Em andamento", "due": "Jun" },
+      { "id": "T7", "t": "Edital do desafio", "p": "P-105", "col": "Concluído", "due": "Mai" },
+      { "id": "T8", "t": "Banca de seleção", "p": "P-105", "col": "Backlog", "due": "Jul" },
+      { "id": "T9", "t": "Diagnóstico de competências digitais", "p": "P-106", "col": "Backlog", "due": "Set" }
+    ]
+  },
+  "risks": [
+    { "id": "R1", "p": "P-104", "risk": "Atraso do fornecedor na fase 1", "prob": 4, "impact": 5, "response": "Marcos contratuais e plano de contingência" },
+    { "id": "R2", "p": "P-102", "risk": "Restrição de uso de dados pessoais", "prob": 3, "impact": 4, "response": "Parecer jurídico e anonimização" },
+    { "id": "R3", "p": "P-103", "risk": "Projeto não atender a critério de elegibilidade", "prob": 3, "impact": 5, "response": "Checklist regra a regra antes da redação" },
+    { "id": "R4", "p": "P-105", "risk": "Baixa adesão de startups", "prob": 2, "impact": 3, "response": "Divulgação com hub regional" },
+    { "id": "R5", "p": "P-101", "risk": "Falta de tempo das equipes", "prob": 3, "impact": 2, "response": "Patrocínio da diretoria e horas protegidas" }
+  ],
+  "deliverables": [
+    { "p": "P-101", "d": "Funil de ideias publicado", "status": "ok", "label": "Entregue" },
+    { "p": "P-102", "d": "Relatório da PoC", "status": "warn", "label": "Em andamento" },
+    { "p": "P-103", "d": "Proposta submetida", "status": "info", "label": "Em estruturação" },
+    { "p": "P-104", "d": "Go-live fase 1", "status": "risk", "label": "Atrasado" },
+    { "p": "P-105", "d": "Edital do desafio", "status": "ok", "label": "Entregue" },
+    { "p": "P-106", "d": "Plano da trilha", "status": "idle", "label": "Não iniciado" }
+  ]
+}

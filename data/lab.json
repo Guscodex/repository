@@ -1,0 +1,102 @@
+{
+  "_meta": { "note": "Experimentos do Innovation Lab. 'kind' indica se é trabalho realizado (realizado) ou protótipo conceitual (protótipo). Protótipos são demonstrações sem dados reais." },
+  "categories": ["AI Projects", "Automation", "Web Development", "Digital Products", "UX/UI", "Innovation Tools", "Data Visualization", "Prototypes", "Research"],
+  "items": [
+    {
+      "id": "plataforma-portfolio", "title": "Esta plataforma: portfólio modular orientado a dados", "kind": "realizado",
+      "categories": ["Web Development", "Digital Products", "UX/UI"],
+      "problem": "O portfólio anterior era uma SPA em React dependente de build e de uma chave de API no front-end, difícil de manter e de evoluir para demonstrar métodos.",
+      "hypothesis": "Um site estático, com conteúdo em JSON e módulos JavaScript isolados, é mais fácil de manter no GitHub Pages e de migrar depois para Next.js ou Supabase.",
+      "solution": "Design system próprio, páginas em HTML semântico, dados versionados em /data e módulos de renderização por página.",
+      "tech": ["HTML5", "CSS3", "JavaScript", "JSON", "SVG"],
+      "process": ["Inventário do conteúdo do CV", "Arquitetura de informação", "Design system", "Módulos por página", "Testes de acessibilidade e responsividade"],
+      "prototype": { "label": "Ver código no GitHub", "href": "https://github.com/Guscodex" },
+      "results": "Site publicado de forma estática, sem backend e sem chaves expostas.",
+      "learnings": "Separar dados de apresentação facilita atualizar o conteúdo sem mexer no layout."
+    },
+    {
+      "id": "diagnostico-maturidade", "title": "Diagnóstico de maturidade em inovação", "kind": "protótipo",
+      "categories": ["Innovation Tools", "Data Visualization", "Prototypes"],
+      "problem": "Diagnósticos de inovação costumam ficar em planilhas difíceis de discutir com a liderança.",
+      "hypothesis": "Um radar interativo com 11 dimensões torna a conversa sobre gaps e prioridades mais objetiva.",
+      "solution": "Autoavaliação por dimensão, radar em SVG e recomendações automáticas para as dimensões mais frágeis.",
+      "tech": ["JavaScript", "SVG"],
+      "process": ["Definição das dimensões", "Escala de maturidade", "Regras de recomendação", "Interface"],
+      "prototype": { "label": "Abrir protótipo", "href": "consulting.html#diagnostic" },
+      "results": "Protótipo funcional, sem coleta de dados.",
+      "learnings": "A recomendação precisa ser validada em entrevista; a ferramenta organiza a conversa, não substitui o diagnóstico."
+    },
+    {
+      "id": "funding-pipeline", "title": "Funding pipeline e análise de aderência", "kind": "protótipo",
+      "categories": ["Innovation Tools", "Prototypes"],
+      "problem": "Oportunidades de fomento se perdem entre e-mails e planilhas, e muitas propostas começam sem checar elegibilidade.",
+      "hypothesis": "Um pipeline visual e um checklist de aderência antes da redação reduzem esforço em editais sem aderência.",
+      "solution": "Fichas de instrumentos, pipeline em 12 etapas e questionário ponderado de aderência.",
+      "tech": ["JavaScript", "JSON", "localStorage"],
+      "process": ["Modelo de dados da oportunidade", "Etapas do pipeline", "Pesos de aderência", "Interface"],
+      "prototype": { "label": "Abrir protótipo", "href": "funding.html#intelligence" },
+      "results": "Protótipo funcional com dados demonstrativos.",
+      "learnings": "A análise de aderência precisa ser específica por edital; o checklist genérico serve como triagem inicial."
+    },
+    {
+      "id": "pm-dashboard", "title": "Dashboard de portfólio de projetos", "kind": "protótipo",
+      "categories": ["Data Visualization", "Prototypes"],
+      "problem": "Comitês decidem melhor quando status, riscos, orçamento e marcos aparecem juntos.",
+      "hypothesis": "Uma visão única com KPIs, Gantt, Kanban e matriz de riscos acelera a priorização.",
+      "solution": "Dashboard estático com dados fictícios e visualizações em SVG e CSS.",
+      "tech": ["JavaScript", "SVG", "CSS Grid"],
+      "process": ["Indicadores de portfólio", "Visualizações", "Interações"],
+      "prototype": { "label": "Abrir protótipo", "href": "project-management.html" },
+      "results": "Protótipo funcional com dados de demonstração.",
+      "learnings": "Integração futura com Supabase permitirá dados reais e múltiplos usuários."
+    },
+    {
+      "id": "cpsi-tracker", "title": "Painel de desafios de inovação pública", "kind": "protótipo",
+      "categories": ["Innovation Tools", "Data Visualization", "Prototypes"],
+      "problem": "Órgãos públicos têm dificuldade de acompanhar em que etapa está cada desafio de inovação.",
+      "hypothesis": "Um painel por etapa do framework CPSI dá visibilidade para gestores e controle.",
+      "solution": "Painel com etapas, status e indicadores por desafio, com dados fictícios.",
+      "tech": ["JavaScript", "JSON"],
+      "process": ["Framework em 7 etapas", "Modelo de dados", "Painel"],
+      "prototype": { "label": "Abrir protótipo", "href": "cpsi.html#dashboard" },
+      "results": "Protótipo funcional com dados de demonstração.",
+      "learnings": "Cada etapa precisa de evidência registrada para facilitar auditoria."
+    },
+    {
+      "id": "editor-ia", "title": "Editor de imagens com IA generativa", "kind": "realizado",
+      "categories": ["AI Projects", "Prototypes"],
+      "problem": "Testar na prática o uso de modelos generativos para edição de imagem por instrução em linguagem natural.",
+      "hypothesis": "Uma interface simples (upload + instrução) torna a IA generativa acessível a usuários não técnicos.",
+      "solution": "Componente React integrado à API Gemini no portfólio anterior.",
+      "tech": ["React", "TypeScript", "Gemini API"],
+      "process": ["Interface de upload", "Prompt de edição", "Exibição do resultado"],
+      "prototype": null,
+      "results": "Funcionou como experimento. Foi retirado desta versão porque exigia chave de API exposta no navegador.",
+      "learnings": "Recursos de IA em sites estáticos precisam de um backend ou função serverless para proteger credenciais."
+    },
+    {
+      "id": "acessibilidade", "title": "Acessibilidade integrada: VLibras, fonte e contraste", "kind": "realizado",
+      "categories": ["UX/UI", "Web Development"],
+      "problem": "Portfólios raramente consideram pessoas surdas, com baixa visão ou que navegam por teclado.",
+      "hypothesis": "Recursos simples de acessibilidade ampliam o público sem custo relevante.",
+      "solution": "Widget com ajuste de fonte e alto contraste, integração com VLibras, navegação por teclado e foco visível.",
+      "tech": ["JavaScript", "VLibras", "ARIA"],
+      "process": ["Auditoria de contraste", "Navegação por teclado", "Leitores de tela"],
+      "prototype": null,
+      "results": "Presente no portfólio anterior e mantido nesta versão.",
+      "learnings": "Acessibilidade precisa estar no design system, não só em um widget."
+    },
+    {
+      "id": "ia-workflow", "title": "IA no fluxo de trabalho de projetos", "kind": "protótipo",
+      "categories": ["AI Projects", "Automation", "Research"],
+      "problem": "Atividades repetitivas de estruturação de projetos (resumos de edital, checklists, rascunhos de cronograma) consomem tempo de análise.",
+      "hypothesis": "Ferramentas de IA como Claude Code e Gemini aceleram rascunhos, desde que um humano revise regras e números.",
+      "solution": "Roteiro de uso de IA em cada fase do framework de estruturação, com pontos obrigatórios de revisão humana.",
+      "tech": ["Claude Code", "Gemini"],
+      "process": ["Mapear tarefas por fase", "Testar prompts", "Definir pontos de revisão"],
+      "prototype": null,
+      "results": "Em experimentação. Resultados serão documentados.",
+      "learnings": "IA ajuda a ler e organizar; a decisão sobre elegibilidade continua sendo humana e baseada no edital."
+    }
+  ]
+}

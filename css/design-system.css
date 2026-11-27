@@ -1,0 +1,159 @@
+/* ==========================================================================
+   Design System — Gustavo Vilela Santos
+   Conceito: "Interseção". Uma folha de projeto (grid técnico) onde estratégia,
+   tecnologia, projetos e recursos se cruzam. Editorial, modular, institucional.
+   Tokens primeiro; componentes e páginas usam apenas variáveis.
+   ========================================================================== */
+
+:root {
+  /* Cor — neutros frios com leve viés azul, cobalto como sinal, âmbar para atenção */
+  --paper: #f4f5f2;
+  --surface: #ffffff;
+  --surface-2: #eceee9;
+  --ink: #12161d;
+  --ink-2: #3d4452;
+  --muted: #6a7180;
+  --line: #d7dad3;
+  --line-strong: #b9bdb4;
+  --grid: rgba(18, 22, 29, 0.045);
+
+  --accent: #2a45cf;          /* cobalto: ação, links, foco */
+  --accent-ink: #ffffff;
+  --accent-soft: #e3e7fb;
+  --signal: #c98a0b;          /* âmbar: atenção, protótipos */
+  --signal-soft: #fbf0d6;
+
+  /* Semântica de status (independe do acento) */
+  --ok: #1f7a55;     --ok-soft: #dcefe6;
+  --warn: #a86b00;   --warn-soft: #f8ead0;
+  --risk: #b5352b;   --risk-soft: #f6dedb;
+  --info: #2a45cf;   --info-soft: #e3e7fb;
+  --idle: #6a7180;   --idle-soft: #e7e8e4;
+
+  /* Pilares (usados em gráficos e marcadores) */
+  --p1: #2a45cf;   /* Innovation Consulting */
+  --p2: #1f7a55;   /* Project Management */
+  --p3: #c98a0b;   /* Funding & Structuring */
+  --p4: #7a3fc4;   /* Technology & AI */
+
+  /* Tipografia */
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.375rem;
+  --fs-xl: clamp(1.6rem, 1.2rem + 1.4vw, 2.1rem);
+  --fs-2xl: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  --fs-3xl: clamp(2.5rem, 1.6rem + 4vw, 4.6rem);
+
+  --lh-tight: 1.08;
+  --lh-snug: 1.3;
+  --lh-body: 1.62;
+
+  /* Espaço e forma */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem; --s7: 3rem; --s8: 4.5rem; --s9: 6rem;
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+  --shadow: 0 1px 2px rgba(18, 22, 29, 0.06), 0 8px 24px -12px rgba(18, 22, 29, 0.18);
+  --container: 1180px;
+  --measure: 66ch;
+  --header-h: 64px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1218; --surface: #161a22; --surface-2: #1c212b;
+    --ink: #e9ebef; --ink-2: #c0c5cf; --muted: #8d94a3;
+    --line: #2a303b; --line-strong: #3b4250; --grid: rgba(233, 235, 239, 0.04);
+    --accent: #8ea0ff; --accent-ink: #0f1218; --accent-soft: #1f2748;
+    --signal: #f0b43c; --signal-soft: #3a2d10;
+    --ok: #5ccb98; --ok-soft: #133226; --warn: #f0b43c; --warn-soft: #3a2d10;
+    --risk: #ff8a7f; --risk-soft: #3d1d1a; --info: #8ea0ff; --info-soft: #1f2748;
+    --idle: #8d94a3; --idle-soft: #242a35;
+    --p1: #8ea0ff; --p2: #5ccb98; --p3: #f0b43c; --p4: #c09bff;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1218; --surface: #161a22; --surface-2: #1c212b;
+  --ink: #e9ebef; --ink-2: #c0c5cf; --muted: #8d94a3;
+  --line: #2a303b; --line-strong: #3b4250; --grid: rgba(233, 235, 239, 0.04);
+  --accent: #8ea0ff; --accent-ink: #0f1218; --accent-soft: #1f2748;
+  --signal: #f0b43c; --signal-soft: #3a2d10;
+  --ok: #5ccb98; --ok-soft: #133226; --warn: #f0b43c; --warn-soft: #3a2d10;
+  --risk: #ff8a7f; --risk-soft: #3d1d1a; --info: #8ea0ff; --info-soft: #1f2748;
+  --idle: #8d94a3; --idle-soft: #242a35;
+  --p1: #8ea0ff; --p2: #5ccb98; --p3: #f0b43c; --p4: #c09bff;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 28px -14px rgba(0,0,0,.7);
+  color-scheme: dark;
+}
+
+/* Alto contraste (widget de acessibilidade) */
+:root[data-contrast="high"] {
+  --paper: #ffffff; --surface: #ffffff; --surface-2: #f2f2f2;
+  --ink: #000000; --ink-2: #000000; --muted: #222222;
+  --line: #000000; --line-strong: #000000; --accent: #0019a8; --accent-soft: #dfe4ff;
+  color-scheme: light;
+}
+
+/* ---------- Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 16px); }
+html[data-font="lg"] { font-size: 112.5%; }
+html[data-font="xl"] { font-size: 125%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--lh-body);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+img, svg { max-width: 100%; }
+img { height: auto; display: block; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: var(--lh-tight); margin: 0; text-wrap: balance; font-weight: 600; letter-spacing: -0.015em; }
+h1 { font-size: var(--fs-3xl); letter-spacing: -0.03em; }
+h2 { font-size: var(--fs-2xl); letter-spacing: -0.025em; }
+h3 { font-size: var(--fs-lg); line-height: var(--lh-snug); }
+h4 { font-size: var(--fs-md); line-height: var(--lh-snug); }
+p { margin: 0; }
+p + p { margin-top: var(--s4); }
+ul, ol { margin: 0; padding-left: 1.2em; }
+li + li { margin-top: var(--s1); }
+hr { border: 0; border-top: 1px solid var(--line); margin: var(--s6) 0; }
+small { font-size: var(--fs-sm); }
+code, kbd { font-family: var(--font-mono); font-size: 0.9em; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: 16px; top: -100px; z-index: 100; background: var(--ink); color: var(--paper); padding: var(--s2) var(--s4); border-radius: var(--radius-sm); }
+.skip-link:focus { top: calc(env(safe-area-inset-top, 0px) + 8px); }
+
+/* Utilitários tipográficos */
+.eyebrow { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.lead { font-size: var(--fs-md); color: var(--ink-2); max-width: var(--measure); }
+.muted { color: var(--muted); }
+.mono { font-family: var(--font-mono); }
+.num { font-variant-numeric: tabular-nums; }
+.prose { max-width: var(--measure); }
+.prose p, .prose li { color: var(--ink-2); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+}
+[hidden] { display: none !important; }
